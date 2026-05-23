@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Website</title>
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <div class="wrapper">
+        <header class="container">
+        <span class="logo"> © КН-101 Данилов Д. Кудрявцев М.</span>
+        <nav>
+            <div></div>
+            <ul>
+                <li class="active"><a href="#">Главная</a></li>
+                <li><a href="#graphics">Графика</a></li>
+                <li><a href="#mechanics">Механики</a></li>
+                <li><a href="#matchmaking">Матчмейкинг</a></li>
+                <li class="btn"><a href="history.html">История</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero container">
+        <div class="hero--info">
+            <h1>ЭВОЛЮЦИЯ COUNTER-STRIKE</h1>
+            <h2>Узнайте путь технологий от GoldSRC до Source 2</h2>
+            <p>Как менялись игровые технологии, графика, механики и соревновательные системы на протяжении развития серии, начиная с ранних версий игры и заканчивая современной версией Counter-Strike 2</p>
+            <button class="btn">Узнать подробнее</button>
+        </div>
+        <img src="img/ctmaincut.png" alt=""> 
+    </div>
+
+    <div class="container goals">
+            <h3>Наши цели</h3>
+        <div class="games">
+            <div class="block">
+                <span><img src="img/logos.png" alt=""></span>
+            </div>
+            
+        </div>
+    </div> 
+
+    <div class="container big-text">
+        <p>
+            Этот проект - хроника 20-летней эволюции CS. Мы вручную протестировали каждую версию: от старых билдов 1.6 до технологий Source 2, чтобы показать развитие геймдева на примере нашей любимой игры. Вспоминайте, сравнивайте и смотрите, как простая модификация превратилась в одну из главных киберспортивных дисциплин
+        </p>
+    </div>
+
+    <div class="container banner" id="graphics">
+        <h2>Графика</h2>
+        <p>Графика является самым наглядным аспектом для сравнения игр. Каждая новая версия делала картинку реалистичнее, но при этом сохраняла узнаваемый стиль и читаемость — чтобы игроки всегда могли быстро различить врага на любом расстоянии.</p>
+        <img src="" alt="">
+    </div>
+
+    <section class="container comparison-section">
+    <div class="comparison-slider" id="slider-container">
+        <div class="img-wrapper before">
+            <img src="img/box16.png" alt="CS 1.6">
+        </div>
+        
+        <div class="img-wrapper after" id="after-img">
+            <img src="img/box22.png" alt="CS 2">
+        </div>
+
+        <input type="range" min="0" max="100" value="50" class="slider-control" id="slider-range">
+        
+        <div class="slider-line" id="line"></div>
+        <div class="slider-handle" id="handle">
+            <span></span>
+        </div>
+    </div>
+    </section>
+
+    <div class="container graphicBefore">
+        <p>Ниже вы можете самостоятельно проследить, как менялась геометрия уровней, плотность окружения и работа со светом. Это не просто скриншоты - это путь длиной в двадцать лет, спрессованный в несколько экранов.</p>
+        <h2>Просто листайте дальше и взгляните на то, как легендарная Nuke прошла путь от простых текстур до фотореалистичного окружения Source 2</h2>
+    </div>
+
+    <div class="parallax bg-16">
+        <div class="content">
+            <h1>CS 1.6</h1>
+            <p>- Простые текстуры низкого разрешения (64–128 пикселей)</p>
+            <p>- Ограниченное количество полигонов (угловатые модели персонажей и объектов)</p>
+            <p>- Простейшие эффекты освещения (без динамических теней)</p>
+            <p>- Несмотря на техническую простоту, игра оставалась популярной благодаря отточенному геймплею</p>
+        </div>
+    </div>
+    <div class="parallax bg-source">
+        <div class="content">
+            <h1>CS Source</h1>
+            <p>- Более качественные текстуры (до 512 пикселей)</p>
+            <p>- Улучшенные модели персонажей (плавные силуэты, проработанные руки и лица)</p>
+            <p>- Реалистичные эффекты освещения и появление динамических теней</p>
+            <p>- Физика объектов стала визуально заметна (ящики разлетаются, гранаты отскакивают)</p>
+        </div>
+    </div>
+    <div class="parallax bg-go">
+        <div class="content">
+            <h1>CS:GO</h1>
+            <p>- Улучшенные карты (переработанные текстуры и геометрия)</p>
+            <p>- Качественные эффекты освещения (блики, отражения)</p>
+            <p>- Появление скинов оружия — новый визуальный элемент</p>
+            <p>- Модели персонажей получили детализацию (нашивки, карманы, экипировка)</p>
+        </div>
+    </div>
+    <div class="parallax bg-cs2">
+        <div class="content">
+            <h1>CS 2</h1>
+            <p>- Фотореалистичная графика благодаря движку Source 2</p>
+            <p>- Текстуры сверхвысокого разрешения (2048+ пикселей)</p>
+            <p>- Динамическое освещение и реалистичные тени в реальном времени</p>
+            <p>- PBR-материалы (металл блестит как металл, ткань выглядит как ткань)</p>
+            <p>- Полное обновление всех игровых карт (ремастер геометрии и освещения)</p>
+        </div>
+    </div>
+
+    <section class="container graphic-section">
+    <div class="graphic-info">
+        <h3>Визуальная революция: Путь от 64 пикселей до Source 2</h3>
+        <p>Каждая новая версия делала картинку реалистичнее, но при этом сохраняла узнаваемый стиль и читаемость — чтобы игроки всегда могли быстро различить врага на любом расстоянии.</p>
+        
+        <div class="eras-text">
+            <h4>Counter Strike 1.6</h4>
+            <p>Графика была предельно простой и утилитарной, чтобы не отвлекать от стрельбы. Скромные текстуры (всего 64–128 пикселей) и малое количество полигонов делали модели угловатыми. По сути, это был верх технологий 1999 года: никаких динамических теней или сложного света.</p>
+
+            <h4>Counter Strike Source</h4>
+            <p>Переход на движок Source стал революцией. Картинка впервые стала реалистичной, а не схематичной. Текстуры «подросли» до 512 пикселей, модели персонажей получили плавные силуэты и проработанные лица. Свет стал сложнее, а динамические тени впервые добавили сцене глубины, сделав игру более атмосферной. </p>
+
+            <h4>Counter Strike:Global Offensive</h4>
+            <p>Разработчики не стали гнаться за фотореализмом, а сосредоточились на детализации и качестве эффектов. Модели персонажей получили нашивки, карманы и уникальную экипировку. Свет заиграл бликами и отражениями на металлических поверхностях. Но главным визуальным нововведением стали скины оружия — новый визуальный слой, который не влиял на геймплей, но кардинально изменил восприятие игры сообществом.</p>
+
+            <h4>Counter Strike 2</h4>
+            <p>Благодаря движку Source 2 графика впервые стала по-настоящему фотореалистичной. Больше никаких «растянутых» пикселей — текстуры сверхвысокого разрешения (2048+) делают картинку невероятно четкой. Динамическое освещение и реалистичные тени работают в реальном времени. Были использованы PRB-материалы (Physically Based Rendering) - это текстуры и параметры шейдеров, имитирующие физическое поведение света на поверхностях для создания реалистичной 3D-графики </p>
+        </div>
+    </div>
+
+    <h4 class="gallery-title">Эволюция модели АК-47</h4>
+    <div class="ak-gallery">
+        <div class="ak-card">
+            <span class="ak-version">CS 1.6</span>
+            <img src="img/ak16.png" alt="АК-47 из CS 1.6">
+            <p class="ak-desc">Угловатость, простые текстуры</p>
+        </div>
+        
+        <div class="ak-card">
+            <span class="ak-version">Source</span>
+            <img src="img/aksource.png" alt="АК-47 из CS Source">
+            <p class="ak-desc">Проработанность, разрешение в 512px</p>
+        </div>
+        
+        <div class="ak-card">
+            <span class="ak-version">CS:GO</span>
+            <img src="img/akgo.png" alt="АК-47 из CS:GO">
+            <p class="ak-desc">Детализация и блики</p>
+        </div>
+        
+        <div class="ak-card">
+            <span class="ak-version">CS2</span>
+            <img src="img/ak2.png" alt="АК-47 из CS2">
+            <p class="ak-desc">Фотореализм, PBR-материалы</p>
+        </div>
+    </div>
+</section>
+
+    <div class="features">
+        <div class="container">
+            <h3>Механики Игры</h3>
+            <p>За 20+ лет истории, Counter-Strike претерпела множество изменений</p>
+            <div class="info">
+                <div class="block">
+                    <img src="img/icon1.png" alt="">
+                    <p>Базовая стрельба и разброс</p>
+                    <img src="img/arrow.png" alt="">
+                </div>
+                <div class="block">
+                    <img src="img/icon2.png" alt="">
+                    <p>Бомба/заложники</p>
+                    <img src="img/arrow.png" alt="">
+                </div>
+                <div class="block">
+                    <img src="img/icon3.png" alt="">
+                    <p>Реалистичная физика объектов</p>
+                    <img src="img/arrow.png" alt="">
+                </div>
+                <div class="block">
+                    <img src="img/icon4.png" alt="">
+                    <p>Новая система прострелов</p>
+                    <img src="img/arrow.png" alt="">
+                </div>
+                <div class="block">
+                    <img src="img/icon5.png" alt="">
+                    <p>Матчмейкинг и ранги</p>
+                    <img src="img/arrow.png" alt="">
+                </div>
+                <div class="block">
+                    <img src="img/icon6.png" alt="">
+                    <p>Граната Молотова и тактика</p>
+                    <img src="img/arrow.png" alt="">
+                </div>
+                <div class="block">
+                    <img src="img/icon7.png" alt="">
+                    <p>Скины и экономика</p>
+                    <img src="img/arrow.png" alt="">
+                </div>
+                <div class="block">
+                    <img src="img/icon8.png" alt="">
+                    <p>Динамический дым, стрельба</p>
+                    <img src="img/arrow.png" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+        
+        <section class="container mechanics-section" id="mechanics">
+        <div class="section-header">
+            <h3>Механики Игры</h3>
+            <p class="section-sub">Четыре эпохи — четыре философии геймплея. От спрей-паттернов на движке GoldSRC до субтикового сервера Source 2.</p>
+        </div>
+ 
+        <div class="mechanics-grid">
+ 
+            <!-- CS 1.6 -->
+            <div class="mech-card" data-game="cs16">
+                <div class="mech-card__front">
+                    <span class="mech-badge">CS 1.6</span>
+                    <div class="mech-icon">
+                        <img src="img/icon1.png" alt="Стрельба CS 1.6">
+                    </div>
+                    <h4>GoldSRC: это база</h4>
+                    <p class="mech-hint">Нажми, чтобы узнать подробнее →</p>
+                </div>
+                <div class="mech-card__back">
+                    <span class="mech-badge">CS 1.6</span>
+                    <ul>
+                        <li><strong>Стрельба</strong> — основа ганплея строилась на жёстких спрей-паттернах и моментальной остановке перед выстрелом. АК-47 убивал в голову с одной пули даже через часть поверхностей, а точность напрямую зависела от контроля движения. Ошибки почти не прощались.</li>
+
+                        <li><strong>Физика</strong> — GoldSRC практически не использовал полноценную физическую симуляцию. Большинство объектов были статичными, а взаимодействие с окружением ограничивалось простыми коллизиями и скриптами карты.</li>
+
+                        <li><strong>Гранаты</strong> — набор был минимальным: HE, flashbang и smoke. Дым представлял собой плоский спрайт без объёма и часто работал нестабильно: на разных видеокартах игроки могли видеть его по-разному.</li>
+
+                        <li><strong>Сетевой код</strong> — на обычных публичных серверах тикрейт часто был около 33, из-за чего регистрация попаданий ощущалась «тяжёлой». На турнирных серверах использовали 100 tick, где стрельба становилась заметно отзывчивее.</li>
+                    </ul>
+                </div>
+                
+            </div>
+ 
+            <!-- CS Source -->
+            <div class="mech-card" data-game="source">
+                <div class="mech-card__front">
+                    <span class="mech-badge">CS: Source</span>
+                    <div class="mech-icon">
+                        <img src="img/icon3.png" alt="Физика Source">
+                    </div>
+                    <h4>Source: появление физики в игре</h4>
+                    <p class="mech-hint">Нажми, чтобы узнать подробнее →</p>
+                </div>
+                <div class="mech-card__back">
+                    <span class="mech-badge">CS: Source</span>
+                    <ul>
+                        <li><strong>Стрельба</strong> — механика осталась узнаваемой для игроков 1.6, но благодаря новому сетевому коду и Source-движку регистрация попаданий стала стабильнее. Игра ощущалась плавнее, особенно на высоком FPS.</li>
+
+                        <li><strong>Физика Havok</strong> — Source впервые добавил полноценную физическую модель. Бочки, ящики и другой реквизит реагировали на взрывы, а ragdoll-анимации сделали перестрелки заметно зрелищнее.</li>
+
+                        <li><strong>Гранаты</strong> — дым стал состоять из частиц и выглядел объёмнее, хотя всё ещё не взаимодействовал с окружением. Flashbang получила более реалистичное ослепление: эффект зависел от угла взгляда и дистанции.</li>
+
+                        <li><strong>Тикрейт</strong> — стандартом для серверов Source стали 66 tick. Этого хватало для комфортной игры, хотя соревновательное сообщество всё равно предпочитало 100-tick сервера.</li>
+                    </ul>
+                </div>
+                
+            </div>
+ 
+            <!-- CS:GO -->
+            <div class="mech-card" data-game="csgo">
+                <div class="mech-card__front">
+                    <span class="mech-badge">CS:GO</span>
+                    <div class="mech-icon">
+                        <img src="img/icon6.png" alt="Молотов CS:GO">
+                    </div>
+                    <h4>128 тик, новые гранаты</h4>
+                    <p class="mech-hint">Нажми, чтобы узнать подробнее →</p>
+                </div>
+                <div class="mech-card__back">
+                    <span class="mech-badge">CS:GO</span>
+                    <ul>
+                        <li><strong>Стрельба</strong> — в CS:GO спрей-контроль окончательно превратился в отдельный навык. У каждого оружия появился собственный рисунок отдачи, который приходилось учить мышечной памятью. Особенно это чувствовалось на AK-47 и M4.</li>
+
+                        <li><strong>Молотов и incendiary</strong> — появление зажигательных гранат полностью изменило тактический темп игры. Теперь проход можно было перекрыть не дымом, а огнём, вынуждая соперника менять тайминг атаки.</li>
+
+                        <li><strong>Прострелы</strong> — система пенетрации материалов стала сложнее. Разные поверхности по-разному поглощали урон, поэтому знание прострелов превратилось в важную часть соревновательной игры.</li>
+
+                        <li><strong>Тикрейт</strong> — Valve оставила официальный матчмейкинг на 64 tick, из-за чего сообщество постоянно спорило о точности регистрации. FACEIT и ESEA использовали 128 tick, который считался стандартом для серьёзной игры.</li>
+                    </ul>
+                </div>
+               
+            </div>
+ 
+            <!-- CS2 -->
+            <div class="mech-card" data-game="cs2">
+                <div class="mech-card__front">
+                    <span class="mech-badge">CS2</span>
+                    <div class="mech-icon">
+                        <img src="img/icon8.png" alt="Динамический дым CS2">
+                    </div>
+                    <h4>Sub-Tick: Конец эпохи тикрейта</h4>
+                    <p class="mech-hint">Нажми, чтобы узнать подробнее →</p>
+                </div>
+                <div class="mech-card__back">
+                    <span class="mech-badge">CS2</span>
+                    <ul>
+                        <li><strong>Sub-Tick</strong> — Source 2 отказался от классической системы обработки действий только внутри тика. Сервер теперь фиксирует точный момент выстрела, прыжка или движения между обновлениями, из-за чего управление ощущается стабильнее независимо от tickrate.</li>
+
+                        <li><strong>Динамический дым</strong> — дымовые гранаты впервые стали полноценным объёмным объектом. Взрывы раздувают дым, пули временно пробивают в нём отверстия, а сама завеса реагирует на пространство карты.</li>
+
+                        <li><strong>Физика Source 2</strong> — обновлённый движок улучшил коллизии, освещение и обработку объектов. Карты стали детальнее, а взаимодействие с окружением — заметно точнее и предсказуемее.</li>
+
+                        <li><strong>Стрельба</strong> — базовая модель отдачи сохранилась из CS:GO, чтобы не ломать привычную механику, но Valve переработала регистрацию попаданий и синхронизацию действий клиента с сервером.</li>
+                    </ul>
+                </div>
+                
+            </div>
+ 
+        </div><!-- /mechanics-grid -->
+    </section>
+ 
+    <!-- ══════════════════════════════════════════
+         SECTION: MATCHMAKING
+    ══════════════════════════════════════════ -->
+    <section class="container matchmaking-section" id="matchmaking">
+        <div class="section-header">
+            <h3>Матчмейкинг и Социальная Среда</h3>
+            <p class="section-sub">От ручного поиска серверов и игры в компьютерных клубах до полноценного матчмейкинга, рейтинговых систем и современного CS Rating в CS2.</p>
+        </div>
+ 
+        <div class="rank-ladder">
+ 
+            <div class="rank-step fade-in-up" data-step="0">
+                <div class="rank-step__era">
+                    <span class="era-label cs16">CS 1.6</span>
+                    <div class="era-icon era-icon--irc">
+                        <div class="irc-bubble">
+                            <span>#cs.gather</span>
+                            <span class="irc-line">looking 4 game 5v5</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="rank-step__info">
+                    <h4>Ручной поиск серверов и первые комьюнити</h4>
+
+                    <p>
+                        Во времена CS 1.6 никакого автоматического матчмейкинга не существовало.
+                        Игроки сами искали серверы через встроенный браузер, форумы,
+                        IRC-чаты и программы вроде GameSpy.
+                        Хорошие сервера знали буквально «по именам»,
+                        а постоянные игроки быстро запоминали друг друга.
+                    </p>
+                    <p>
+                    Репутация строилась не на цифрах и рейтингах,
+                    а на узнаваемом никнейме и уровне игры.
+                    Если игрок хорошо стрелял или был известен в комьюнити,
+                    его начинали приглашать в миксы и кланвары вручную.
+                </p>
+                    <div class="rank-badge rank-badge--irc">
+                        <span>Основа системы: серверы сообщества и репутация игрока</span>
+                    </div>
+                </div>
+                <div class="rank-step__connector"></div>
+            </div>
+ 
+            <div class="rank-step fade-in-up" data-step="1">
+                <div class="rank-step__era">
+                    <span class="era-label source">CS: Source</span>
+                    <div class="era-icon era-icon--steam">
+                        <div class="steam-friends">
+                            <div class="sf-dot online"></div>
+                            <span>Friends list</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="rank-step__info">
+                    <h4>Steam Friends & Сторонние лиги</h4>
+                    <p>После появления списка друзей в Steam, поиск игроков и организация матчей стали гораздо проще. Появились приглашения в лобби и единая система серверов. Но полноценного встроенного рейтинга в Counter-Strike всё ещё не было.</p>
+                    <p>
+                    Именно в этот период начали активно развиваться сторонние платформы —
+                    ESL, ESEA и другие лиги.
+                    Там уже использовались собственные рейтинги,
+                    античит-системы и более серьёзный соревновательный подход.
+                </p>
+                    <div class="rank-badge rank-badge--steam">
+                        <span>Первые рейтинги: ESEA, ESL и сторонние лиги</span>
+                    </div>
+                </div>
+                <div class="rank-step__connector"></div>
+            </div>
+ 
+            <div class="rank-step fade-in-up" data-step="2">
+                <div class="rank-step__era">
+                    <span class="era-label csgo">CS:GO</span>
+                    <div class="era-icon era-icon--ranks">
+                        <div class="rank-icons-row">
+                            <div class="ri ri--silver">S1</div>
+                            <div class="ri ri--gold">GN</div>
+                            <div class="ri ri--eagle">LE</div>
+                            <div class="ri ri--global">GE</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rank-step__info">
+                    <h4>Появление рангов и матчмейкинга в CS:GO</h4>
+
+                    <p>
+                        CS:GO впервые сделал соревновательную игру доступной для обычных игроков.
+                        Valve добавила полноценный матчмейкинг:
+                        система сама подбирала соперников примерно одинакового уровня,
+                        а после ряда побед игрок получал новое звание.
+                    </p>
+
+                    <p>
+                        В основе лежал алгоритм Glicko-2 со скрытым рейтингом.
+                        Игрок видел только звание — от Silver до Global Elite,
+                        но за ним стояла полноценная система расчёта MMR.
+                    </p>
+                    <div class="rank-badge rank-badge--glicko">
+                        <span>Система рангов: Silver → Global Elite</span>
+                    </div>
+                </div>
+                <div class="rank-step__connector"></div>
+            </div>
+ 
+            <div class="rank-step fade-in-up" data-step="3">
+                <div class="rank-step__era">
+                    <span class="era-label cs2">CS2</span>
+                    <div class="era-icon era-icon--csrating">
+                        <div class="cs-rating-display">
+                            <span class="csr-number">12 450</span>
+                            <span class="csr-label">CS Rating</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="rank-step__info">
+                    <h4>CS Rating и новая система Premier</h4>
+
+                    <p>
+                        В CS2 Valve отказалась от старой системы званий
+                        в основном соревновательном режиме.
+                        Вместо скрытого рейтинга появился открытый CS Rating —
+                        конкретное число, которое меняется после каждого матча.
+                    </p>
+
+                    <p>
+                        Игрок теперь видит свой прогресс напрямую:
+                        сколько рейтинга он получил за победу
+                        и сколько потерял после поражения.
+                        Дополнительно появились региональные таблицы лидеров
+                        и режим Premier, ставший главным соревновательным форматом игры.
+                    </p>
+
+                    <div class="rank-badge rank-badge--csr">
+                        <span>Современная система: CS Rating и Premier Mode</span>
+                    </div>
+                </div>
+            </div>
+ 
+        </div><!-- /rank-ladder -->
+    </section>
+ 
+    <!-- ══════════════════════════════════════════
+         SECTION: BUY MENU
+    ══════════════════════════════════════════ -->
+    <section class="container buymenu-section" id="buymenu">
+        <div class="section-header">
+            <h3>Изменения интерфейса закупки</h3>
+            <p class="section-sub">От текстовых списков с цифровыми кнопками до визуального грид-интерфейса CS2.</p>
+        </div>
+ 
+        <div class="buymenu-grid">
+ 
+            <div class="bm-card fade-in-up">
+                <span class="bm-era cs16">CS 1.6</span>
+                <div class="bm-mockup bm-mockup--16">
+                    <img src="img/menu116.png" alt="Buy Menu CS 1.6">
+                </div>
+                <div class="bm-info">
+                    <h4>Текстовый список с кнопками</h4>
+                    <p>Закупка через цифровые клавиши: нажал «4», потом «1» — купил AK-47. Интерфейс полностью текстовый. Скорость зависела от знания горячих клавиш наизусть.</p>
+                </div>
+            </div>
+ 
+            <div class="bm-card fade-in-up">
+                <span class="bm-era source">CS: Source</span>
+                <div class="bm-mockup bm-mockup--source">
+                    <img src="img/menuss.png" alt="Buy Menu CS Source">
+                </div>
+                <div class="bm-info">
+                    <h4>Графический интерфейс + превью</h4>
+                    <p>Source Engine позволил добавить визуальные элементы: панели, иконки, превью оружия. Категории стали складываться.</p>
+                </div>
+            </div>
+ 
+            <div class="bm-card fade-in-up">
+                <span class="bm-era csgo">CS:GO</span>
+                <div class="bm-mockup bm-mockup--go">
+                    <img src="img/menugoo.png" alt="Buy Menu CS GO">
+                </div>
+                <div class="bm-info">
+                    <h4>Buy Wheel: Радиальное меню</h4>
+                    <p>CS:GO ввёл «Buy Wheel» — радиальное меню с категориями. Навигация мышью вместо цифр. Интуитивнее для новичков, но медленнее для ветеранов, знавших все сочетания клавиш наизусть.</p>
+                </div>
+            </div>
+ 
+            <div class="bm-card fade-in-up">
+                <span class="bm-era cs2">CS2</span>
+                <div class="bm-mockup bm-mockup--cs2">
+                    <img src="img/menu22.png" alt="Buy Menu CS 2">
+                </div>
+                <div class="bm-info">
+                    <h4>Grid Layout: Визуальная сетка</h4>
+                    <p>CS2 вернул скорость закупки: сетка иконок с ценами, фильтры по категориям, мгновенный поиск. Баланс между наглядностью Source и скоростью 1.6.</p>
+                </div>
+            </div>
+ 
+        </div><!-- /buymenu-grid -->
+    </section>
+ 
+    <!-- ══════════════════════════════════════════
+         SECTION: MEDIA GALLERY
+    ══════════════════════════════════════════ -->
+    <section class="container media-section" id="media">
+        <div class="section-header">
+            <h3>Игровая Атмосфера</h3>
+
+            <p class="section-sub">
+                Counter-Strike всегда была чем-то большим, чем просто шутер.
+                Для кого-то всё началось с компьютерных клубов и Dust2 в CS 1.6,
+                кто-то часами изучал физику Source,
+                кто-то вырос на эпохе Major-турниров CS:GO,
+                а кто-то впервые зашёл уже в CS2 с её новым движком и динамическим дымом.
+            </p>
+
+            <p class="section-sub">
+                У каждого поколения игроков осталась «своя» Counter-Strike —
+                та самая версия, с которой связаны первые клатчи,
+                бессонные ночи в матчмейкинге,
+                друзья по Steam и тысячи сыгранных раундов.
+                Именно поэтому каждая эпоха серии воспринимается по-разному,
+                но остаётся одинаково важной для сообщества.
+            </p>
+        </div>
+
+        <div class="media-grid">
+            <div class="media-card media-large">
+                <img src="img/dedust16.jpg" alt="Dust2">
+                <div class="media-overlay">
+                    <span>CS 1.6</span>
+                    <h4>Dust2 и эпоха компьютерных клубов</h4>
+                    <p>Для многих игроков именно CS 1.6 стала первой настоящей соревновательной игрой.
+                        Простая графика не мешала главному — напряжённым перестрелкам,
+                        LAN-турнирам и атмосфере компьютерных клубов начала 2000-х.</p>
+                </div>
+            </div>
+
+            <div class="media-card">
+                <img src="img/source_physics.png" alt="Source">
+                <div class="media-overlay">
+                    <span>CS: Source</span>
+                    <h4>Source и новый уровень реализма</h4>
+                    <p>Source показал игру с другой стороны:
+                        Игра стала заметно атмосфернее и технологичнее</p>
+                </div>
+            </div>
+
+            <div class="media-card">
+                <img src="img/csgo_major.jpg" alt="CSGO Major">
+                <div class="media-overlay">
+                    <span>CS:GO</span>
+                    <h4>Рождение глобального киберспорта</h4>
+                    <p>
+                        Именно CS:GO превратила серию в мировую киберспортивную дисциплину.
+                        Стадионы, Major-турниры и миллионы зрителей на трансляциях
+                        стали новой эпохой Counter-Strike.
+                    </p>
+                </div>
+            </div>
+
+            <div class="media-card media-wide">
+                <img src="img/cs2_smoke.jpg" alt="CS2 Smoke">
+                <div class="media-overlay">
+                    <span>CS2</span>
+                    <h4>Source 2 и современная эволюция серии</h4>
+                    <p>
+                    CS2 сохранила привычный фундамент Counter-Strike,
+                    но вывела визуальную часть на совершенно новый уровень:
+                    объёмный дым, современное освещение и обновлённый Source 2
+                    сделали игру заметно более живой и кинематографичной.
+                </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SECTION: GAMEPLAY EVOLUTION
+    ══════════════════════════════════════════ -->
+    <section class="container gameplay-section">
+        <div class="section-header">
+            <h3>Эволюция Игрового Процесса</h3>
+            <p class="section-sub">
+                Counter-Strike оставался верен базовой формуле: точная стрельба, командная игра
+                и контроль экономики. Но каждая версия по-своему меняла темп и восприятие матчей.
+            </p>
+        </div>
+
+        <div class="gameplay-panels">
+            <div class="gameplay-panel">
+                <h4>Counter-Strike 1.6</h4>
+                <p>
+                    Игроки ценили чистую механику стрельбы и высокий skill ceiling.
+                    Почти всё зависело от реакции, контроля спрея и знания карт.
+                </p>
+            </div>
+
+            <div class="gameplay-panel">
+                <h4>Counter-Strike: Source</h4>
+                <p>
+                    Source добавил физику и визуальную зрелищность. Матчи стали ощущаться
+                    более «живыми» благодаря новому движку и эффектам.
+                </p>
+            </div>
+
+            <div class="gameplay-panel">
+                <h4>Counter-Strike: Global Offensive</h4>
+                <p>
+                    Именно CS:GO превратил серию в глобальную киберспортивную дисциплину:
+                    появились операции, ранги, Major-турниры и огромная экономика скинов.
+                </p>
+            </div>
+
+            <div class="gameplay-panel">
+                <h4>Counter-Strike 2</h4>
+                <p>
+                    Source 2 и система Sub-Tick сделали игровой процесс плавнее,
+                    а дымовые гранаты стали полноценным интерактивным элементом карты.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         FOOTER
+    ══════════════════════════════════════════ -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="footer-logo">CS EVOLUTION</span>
+                <span class="footer-copy">Учебный проект об истории Counter-Strike</span>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-meta">
+                <p><span class="footer-accent">Данилов Д.А.</span> &amp; <span class="footer-accent">Кудрявцев М.В.</span></p>
+                <p>Группа: <span class="footer-accent">МЕН-150206</span> · Команда: <span class="footer-accent">Team Spilic</span></p>
+            </div>
+            <div class="footer-nav-links">
+                <a href="#mechanics">Механики</a>
+                <a href="#matchmaking">Матчмейкинг</a>
+                <a href="#buymenu">Закупка</a>
+                <a href="history.html">История</a>
+            </div>
+        </div>
+    </footer>
+ 
+</div><!-- /.wrapper -->
+</body>
+</html>
+ 
